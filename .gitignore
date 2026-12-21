@@ -1,0 +1,15 @@
+# Whitelist: this folder also holds private family data and secrets.
+# Only the files listed below are ever tracked.
+*
+!.gitignore
+!README.md
+!LICENSE
+!hebrew_calendar.py
+!birthdays_to_ics.py
+!monthly_digest.py
+!names_ru.example.json
+!digest_config.example.json
+!.env.example
+!run_digest.example.cmd
+!example/
+!example/people.csv
