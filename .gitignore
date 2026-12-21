@@ -11,5 +11,6 @@
 !digest_config.example.json
 !.env.example
 !run_digest.example.cmd
+!sheet_reminder.gs
 !example/
 !example/people.csv
